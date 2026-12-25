@@ -1,6 +1,6 @@
 # YuKey AI
 
-Aplikasi agen AI resmi dari YuKey untuk Android dan Windows.
+Aplikasi agen AI resmi dari YuKey untuk Android, Windows, dan Linux.
 
 Masuk memakai akun YuKey, pilih model yang tersedia, lalu suruh AI membuat website, aplikasi, atau mengerjakan berkas langsung di perangkatmu. Pemakaiannya memotong saldo token di akun YuKey kamu.
 
